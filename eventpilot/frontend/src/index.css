@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+h1, h2, h3 { @apply font-display; letter-spacing: -0.02em; }
+:focus-visible { outline: 2px solid #D81B60; outline-offset: 2px; border-radius: 4px; }
+
+/* The one memorable element: the request form is drawn as an event ticket,
+   with round notches cut into both sides at the perforation. */
+.ticket {
+  --notch: 14px;
+  --perf: 72%;
+  background: #fff;
+  -webkit-mask: radial-gradient(circle var(--notch) at 0 var(--perf), #0000 98%, #000) left / 51% 100% no-repeat,
+                radial-gradient(circle var(--notch) at 100% var(--perf), #0000 98%, #000) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle var(--notch) at 0 var(--perf), #0000 98%, #000) left / 51% 100% no-repeat,
+                radial-gradient(circle var(--notch) at 100% var(--perf), #0000 98%, #000) right / 51% 100% no-repeat;
+  filter: drop-shadow(0 18px 30px rgba(23, 20, 43, 0.16));
+}
+.perforation { border-top: 2px dashed #DDD8EC; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print { nav, .no-print { display: none !important; } body { background: #fff; } }

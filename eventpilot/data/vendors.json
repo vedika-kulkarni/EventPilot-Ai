@@ -1,0 +1,500 @@
+[
+ {
+  "id": "V01",
+  "name": "Lakeview Lawns",
+  "type": "venue",
+  "city": "Bangalore",
+  "price_inr": 350000,
+  "price_unit": "per_day",
+  "capacity": 400,
+  "setting": "outdoor",
+  "tags": "garden lawn lake view wedding reception",
+  "booked_dates": [
+   "2026-12-18",
+   "2026-12-19"
+  ]
+ },
+ {
+  "id": "V02",
+  "name": "The Brigade Hall",
+  "type": "venue",
+  "city": "Bangalore",
+  "price_inr": 180000,
+  "price_unit": "per_day",
+  "capacity": 250,
+  "setting": "indoor",
+  "tags": "air conditioned banquet hall corporate"
+ },
+ {
+  "id": "V03",
+  "name": "Terrace 42",
+  "type": "venue",
+  "city": "Bangalore",
+  "price_inr": 90000,
+  "price_unit": "per_day",
+  "capacity": 80,
+  "setting": "both",
+  "tags": "rooftop terrace cocktail birthday party"
+ },
+ {
+  "id": "V04",
+  "name": "Whitefield Convention Centre",
+  "type": "venue",
+  "city": "Bangalore",
+  "price_inr": 300000,
+  "price_unit": "per_day",
+  "capacity": 900,
+  "setting": "indoor",
+  "tags": "conference convention large hall"
+ },
+ {
+  "id": "V05",
+  "name": "Marine Drive Banquets",
+  "type": "venue",
+  "city": "Mumbai",
+  "price_inr": 420000,
+  "price_unit": "per_day",
+  "capacity": 350,
+  "setting": "indoor",
+  "tags": "sea facing banquet wedding",
+  "booked_dates": [
+   "2026-12-18",
+   "2026-12-19"
+  ]
+ },
+ {
+  "id": "V06",
+  "name": "Juhu Garden Estate",
+  "type": "venue",
+  "city": "Mumbai",
+  "price_inr": 380000,
+  "price_unit": "per_day",
+  "capacity": 300,
+  "setting": "outdoor",
+  "tags": "beach garden lawn wedding"
+ },
+ {
+  "id": "V07",
+  "name": "Bandra Loft",
+  "type": "venue",
+  "city": "Mumbai",
+  "price_inr": 110000,
+  "price_unit": "per_day",
+  "capacity": 90,
+  "setting": "indoor",
+  "tags": "loft studio party birthday"
+ },
+ {
+  "id": "V08",
+  "name": "BKC Summit Hall",
+  "type": "venue",
+  "city": "Mumbai",
+  "price_inr": 320000,
+  "price_unit": "per_day",
+  "capacity": 700,
+  "setting": "indoor",
+  "tags": "conference corporate hall"
+ },
+ {
+  "id": "V09",
+  "name": "Chattarpur Farms",
+  "type": "venue",
+  "city": "Delhi",
+  "price_inr": 450000,
+  "price_unit": "per_day",
+  "capacity": 600,
+  "setting": "outdoor",
+  "tags": "farmhouse lawn grand wedding"
+ },
+ {
+  "id": "V10",
+  "name": "Connaught Club Room",
+  "type": "venue",
+  "city": "Delhi",
+  "price_inr": 160000,
+  "price_unit": "per_day",
+  "capacity": 150,
+  "setting": "indoor",
+  "tags": "heritage club anniversary corporate"
+ },
+ {
+  "id": "V11",
+  "name": "Hauz Khas Rooftop",
+  "type": "venue",
+  "city": "Delhi",
+  "price_inr": 95000,
+  "price_unit": "per_day",
+  "capacity": 70,
+  "setting": "both",
+  "tags": "rooftop party birthday"
+ },
+ {
+  "id": "V12",
+  "name": "Falaknuma Courtyard",
+  "type": "venue",
+  "city": "Hyderabad",
+  "price_inr": 400000,
+  "price_unit": "per_day",
+  "capacity": 300,
+  "setting": "both",
+  "tags": "palace courtyard heritage wedding"
+ },
+ {
+  "id": "V13",
+  "name": "HITEC Conference Hub",
+  "type": "venue",
+  "city": "Hyderabad",
+  "price_inr": 260000,
+  "price_unit": "per_day",
+  "capacity": 800,
+  "setting": "indoor",
+  "tags": "conference tech corporate"
+ },
+ {
+  "id": "V14",
+  "name": "Banjara Garden Hall",
+  "type": "venue",
+  "city": "Hyderabad",
+  "price_inr": 140000,
+  "price_unit": "per_day",
+  "capacity": 220,
+  "setting": "both",
+  "tags": "garden banquet birthday anniversary"
+ },
+ {
+  "id": "C01",
+  "name": "Kaveri Kitchens",
+  "type": "caterer",
+  "city": "Bangalore",
+  "price_inr": 1100,
+  "price_unit": "per_plate",
+  "diet": "veg",
+  "tags": "south indian udupi sattvic"
+ },
+ {
+  "id": "C02",
+  "name": "Spice Route Caterers",
+  "type": "caterer",
+  "city": "Bangalore",
+  "price_inr": 1450,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "north indian mughlai multi cuisine"
+ },
+ {
+  "id": "C03",
+  "name": "Budget Bites",
+  "type": "caterer",
+  "city": "Bangalore",
+  "price_inr": 650,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "simple buffet value"
+ },
+ {
+  "id": "C04",
+  "name": "Konkan Table",
+  "type": "caterer",
+  "city": "Mumbai",
+  "price_inr": 1300,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "seafood coastal maharashtrian"
+ },
+ {
+  "id": "C05",
+  "name": "Jain Rasoi",
+  "type": "caterer",
+  "city": "Mumbai",
+  "price_inr": 1000,
+  "price_unit": "per_plate",
+  "diet": "veg",
+  "tags": "jain gujarati pure veg"
+ },
+ {
+  "id": "C06",
+  "name": "Marine Feast",
+  "type": "caterer",
+  "city": "Mumbai",
+  "price_inr": 1700,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "continental multi cuisine premium"
+ },
+ {
+  "id": "C07",
+  "name": "Dilli Darbar",
+  "type": "caterer",
+  "city": "Delhi",
+  "price_inr": 1500,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "punjabi mughlai tandoori"
+ },
+ {
+  "id": "C08",
+  "name": "Chaat Gali Co.",
+  "type": "caterer",
+  "city": "Delhi",
+  "price_inr": 800,
+  "price_unit": "per_plate",
+  "diet": "veg",
+  "tags": "street food chaat live counters"
+ },
+ {
+  "id": "C09",
+  "name": "Royal Handi",
+  "type": "caterer",
+  "city": "Delhi",
+  "price_inr": 1250,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "north indian buffet"
+ },
+ {
+  "id": "C10",
+  "name": "Nizam Dastarkhwan",
+  "type": "caterer",
+  "city": "Hyderabad",
+  "price_inr": 1600,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "hyderabadi biryani dum"
+ },
+ {
+  "id": "C11",
+  "name": "Andhra Meals Co.",
+  "type": "caterer",
+  "city": "Hyderabad",
+  "price_inr": 900,
+  "price_unit": "per_plate",
+  "diet": "veg",
+  "tags": "andhra telugu veg"
+ },
+ {
+  "id": "C12",
+  "name": "Deccan Delights",
+  "type": "caterer",
+  "city": "Hyderabad",
+  "price_inr": 1200,
+  "price_unit": "per_plate",
+  "diet": "veg-and-nonveg",
+  "tags": "multi cuisine buffet"
+ },
+ {
+  "id": "D01",
+  "name": "Petal & Thread",
+  "type": "decorator",
+  "city": "Bangalore",
+  "price_inr": 120000,
+  "price_unit": "flat",
+  "tags": "floral mandap marigold traditional"
+ },
+ {
+  "id": "D02",
+  "name": "Minimal Mood",
+  "type": "decorator",
+  "city": "Bangalore",
+  "price_inr": 45000,
+  "price_unit": "flat",
+  "tags": "minimal modern fairy lights"
+ },
+ {
+  "id": "D03",
+  "name": "Gulmohar Decor",
+  "type": "decorator",
+  "city": "Mumbai",
+  "price_inr": 150000,
+  "price_unit": "flat",
+  "tags": "floral luxe wedding drapes"
+ },
+ {
+  "id": "D04",
+  "name": "Pop Studio",
+  "type": "decorator",
+  "city": "Mumbai",
+  "price_inr": 50000,
+  "price_unit": "flat",
+  "tags": "colourful modern birthday balloons"
+ },
+ {
+  "id": "D05",
+  "name": "Shahi Sajawat",
+  "type": "decorator",
+  "city": "Delhi",
+  "price_inr": 160000,
+  "price_unit": "flat",
+  "tags": "royal traditional grand stage"
+ },
+ {
+  "id": "D06",
+  "name": "Tinsel Tales",
+  "type": "decorator",
+  "city": "Delhi",
+  "price_inr": 40000,
+  "price_unit": "flat",
+  "tags": "balloons themes birthday budget"
+ },
+ {
+  "id": "D07",
+  "name": "Charminar Creations",
+  "type": "decorator",
+  "city": "Hyderabad",
+  "price_inr": 110000,
+  "price_unit": "flat",
+  "tags": "heritage floral traditional"
+ },
+ {
+  "id": "D08",
+  "name": "Light & Lace",
+  "type": "decorator",
+  "city": "Hyderabad",
+  "price_inr": 42000,
+  "price_unit": "flat",
+  "tags": "minimal fairy lights modern"
+ },
+ {
+  "id": "E01",
+  "name": "DJ Kabir",
+  "type": "entertainment",
+  "city": "Bangalore",
+  "price_inr": 60000,
+  "price_unit": "flat",
+  "tags": "dj bollywood edm dance"
+ },
+ {
+  "id": "E02",
+  "name": "Raag Ensemble",
+  "type": "entertainment",
+  "city": "Bangalore",
+  "price_inr": 45000,
+  "price_unit": "flat",
+  "tags": "live classical ghazal music"
+ },
+ {
+  "id": "E03",
+  "name": "Bandra Beats",
+  "type": "entertainment",
+  "city": "Mumbai",
+  "price_inr": 75000,
+  "price_unit": "flat",
+  "tags": "dj bollywood club"
+ },
+ {
+  "id": "E04",
+  "name": "Dhol Squad",
+  "type": "entertainment",
+  "city": "Mumbai",
+  "price_inr": 35000,
+  "price_unit": "flat",
+  "tags": "dhol baraat live"
+ },
+ {
+  "id": "E05",
+  "name": "Punjabi Tadka Band",
+  "type": "entertainment",
+  "city": "Delhi",
+  "price_inr": 70000,
+  "price_unit": "flat",
+  "tags": "dhol live punjabi band"
+ },
+ {
+  "id": "E06",
+  "name": "DJ Rhea",
+  "type": "entertainment",
+  "city": "Delhi",
+  "price_inr": 55000,
+  "price_unit": "flat",
+  "tags": "dj bollywood pop"
+ },
+ {
+  "id": "E07",
+  "name": "Qawwali Nights",
+  "type": "entertainment",
+  "city": "Hyderabad",
+  "price_inr": 50000,
+  "price_unit": "flat",
+  "tags": "live qawwali sufi"
+ },
+ {
+  "id": "E08",
+  "name": "DJ Arman",
+  "type": "entertainment",
+  "city": "Hyderabad",
+  "price_inr": 58000,
+  "price_unit": "flat",
+  "tags": "dj dance bollywood"
+ },
+ {
+  "id": "P01",
+  "name": "Frame Stories",
+  "type": "photographer",
+  "city": "Bangalore",
+  "price_inr": 90000,
+  "price_unit": "flat",
+  "tags": "candid wedding cinematic"
+ },
+ {
+  "id": "P02",
+  "name": "Snap Express",
+  "type": "photographer",
+  "city": "Bangalore",
+  "price_inr": 25000,
+  "price_unit": "flat",
+  "tags": "event simple quick"
+ },
+ {
+  "id": "P03",
+  "name": "Lens & Lore",
+  "type": "photographer",
+  "city": "Mumbai",
+  "price_inr": 120000,
+  "price_unit": "flat",
+  "tags": "cinematic wedding luxe"
+ },
+ {
+  "id": "P04",
+  "name": "Click Corner",
+  "type": "photographer",
+  "city": "Mumbai",
+  "price_inr": 30000,
+  "price_unit": "flat",
+  "tags": "party birthday event"
+ },
+ {
+  "id": "P05",
+  "name": "Golden Hour Studio",
+  "type": "photographer",
+  "city": "Delhi",
+  "price_inr": 110000,
+  "price_unit": "flat",
+  "tags": "candid wedding traditional"
+ },
+ {
+  "id": "P06",
+  "name": "QuickSnap Delhi",
+  "type": "photographer",
+  "city": "Delhi",
+  "price_inr": 28000,
+  "price_unit": "flat",
+  "tags": "event corporate simple"
+ },
+ {
+  "id": "P07",
+  "name": "Nawabi Frames",
+  "type": "photographer",
+  "city": "Hyderabad",
+  "price_inr": 95000,
+  "price_unit": "flat",
+  "tags": "heritage candid wedding"
+ },
+ {
+  "id": "P08",
+  "name": "Flash Point",
+  "type": "photographer",
+  "city": "Hyderabad",
+  "price_inr": 26000,
+  "price_unit": "flat",
+  "tags": "event party simple"
+ }
+]
