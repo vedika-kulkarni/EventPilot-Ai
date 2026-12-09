@@ -1,4 +1,4 @@
-# Festa
+# EventPilot-Ai
 
 Describe an event in one sentence. Five agents turn it into a costed, weather-checked plan,
 trim it themselves if it is over budget, and wait for the host's approval before anything is
